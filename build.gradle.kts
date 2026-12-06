@@ -70,7 +70,7 @@ tasks.test {
  * Перевіряє, що всі згенеровані .class файли (Java і Kotlin) мають
  * major version 69 (Java 25). Аналог `javap -v ... | grep "major version"`.
  */
-val verifyBytecodeVersion by tasks.registering {
+val verifyBytecodeVersion = tasks.register("verifyBytecodeVersion") {
     group = "verification"
     description = "Verifies that every compiled main class has major version 69 (Java 25)."
 
